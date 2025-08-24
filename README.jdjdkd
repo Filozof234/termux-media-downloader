@@ -1,0 +1,51 @@
+# 📱 Termux Media Downloader Ultimate
+
+[![Python](https://img.shields.io/badge/Python-3.7+-blue.svg)](https://www.python.org/)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Version](https://img.shields.io/badge/Version-5.0-red.svg)](https://github.com)
+
+## 🚀 Özellikler
+
+- ✅ **Yaş Kısıtlaması Bypass** - +18 videoları otomatik indirir
+- ✅ **1000+ Site Desteği** - YouTube, Instagram, TikTok, Facebook vb.
+- ✅ **Dahili Dosya Gezgini** - Dosya yolu yazmaya gerek yok
+- ✅ **Video İşleme** - Dönüştürme, kesme, ses çıkarma
+- ✅ **Toplu İndirme** - Birden fazla URL aynı anda
+- ✅ **Playlist Desteği** - Tüm playlistleri indir
+- ✅ **Cookie Desteği** - Giriş gerektiren videolar için
+
+## 📋 Gereksinimler
+
+- Android (Termux)
+- Python 3.7+
+- FFmpeg
+- 100MB boş alan
+
+## 🔧 Kurulum
+
+### Hızlı Kurulum (Tek Komut)
+```bash
+curl -L https://raw.githubusercontent.com/KULLANICIADIN/termux-media-downloader/main/install.sh | bash
+
+# 1. Termux'u güncelle
+pkg update && pkg upgrade -y
+
+# 2. Gerekli paketleri kur
+pkg install python python-pip ffmpeg git -y
+
+# 3. Storage izni
+termux-setup-storage
+
+# 4. Repoyu klonla
+git clone https://github.com/KULLANICIADIN/termux-media-downloader.git
+cd termux-media-downloader
+
+# 5. Gereksinimleri kur
+pip install -r requirements.txt
+
+# 6. Programı çalıştır
+python main.py
+
+
+
+

@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+
+# İndirme klasörleri
+Downloads/
+TermuxDownloads/
+
+# Config dosyaları
+config.json
+cookies.txt
+download_history.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
